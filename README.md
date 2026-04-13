@@ -49,7 +49,16 @@ plus normal git internals.
 
 ## Usage
 
-Copy the command into the target repo:
+**Install on any server (one-liner):**
+
+```bash
+mkdir -p ~/.claude/commands && curl -o ~/.claude/commands/ots-implementer.md \
+  https://raw.githubusercontent.com/jurand1991/OTS-implementer/master/.claude/commands/ots-implementer.md
+```
+
+This installs `/ots-implementer` globally for the current user on that server.
+
+**Or copy from a local clone:**
 
 ```bash
 mkdir -p .claude/commands
